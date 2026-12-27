@@ -11,14 +11,14 @@
 
 <!-- ═══════════════ HEADER ═══════════════ -->
 
-<img src="terminal-header.svg" alt="Terminal Header" width="820"/>
+<img src="terminal-header.svg" alt="Aspiring SecOps Analyst looking for a junior SOC Analyst / Blue Team role. Licensed drone pilot: industrial inspections." width="820"/>
 
 ***
 
 
 <!-- ═══════════════ SKILLS ═══════════════ -->
 
-<img src="terminal-skills.svg" alt="Skills" width="820"/>
+<img src="terminal-skills.svg" alt="Skills: SIEM basics, MITRE ATT&amp;CK, offensive interests (phishing/MFA bypass, Wi-Fi auditing, AD attacks, lab only), NIS2/KSC2, Linux, Windows, Bash, Python, Proxmox, pfSense, Docker, SDR, industrial drone inspections" width="820"/>
 
 ***
 
@@ -26,11 +26,13 @@
 
 <img src="terminal-projects.svg" alt="Projects" width="820"/>
 
+[pcapng-triage-to-hashcat](https://github.com/Cycuszek/pcapng-triage-to-hashcat) · [nixos-thinkpad-e485](https://github.com/Cycuszek/nixos-thinkpad-e485) · [stl-file-viewer-web-app](https://github.com/Cycuszek/stl-file-viewer-web-app) ([demo](https://cycuszek.github.io/stl-file-viewer-web-app/))
+
 ***
 
 <!-- ═══════════════ CERTIFICATIONS ═══════════════ -->
 
-<img src="terminal-certs.svg" alt="Certifications" width="820"/>
+<img src="terminal-certs.svg" alt="Certifications: CompTIA Security+ in progress; PortSwigger Web Security Academy and Claude certification planned" width="820"/>
 
 ***
 
